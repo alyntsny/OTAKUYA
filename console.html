@@ -1,0 +1,794 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="keywords" content="Nintendo Switch 2, Nintendo Switch OLED, PS5 Pro, PS5 Slim, Xbox Series X, Xbox Series S, OTAKUYA Shopee Mall" />
+    <meta name="description" content="Shop 12.12 Sale Nintendo Switch 2, Nintendo Switch OLED, PlayStation 5, and Xbox Series S/X consoles at OTAKUYA Official Shopee Mall." />
+    <meta name="author" content="Alya Antasya Nur, Muhamad Fariz Izwan, Muhammad Rafeeq Adam, Nabihah" />
+    <title>OTAKUYA</title>
+    <link rel="icon" type="image/jpeg" href="images/logo.jfif" />
+    <link rel="shortcut icon" type="image/jpeg" href="images/logo.jfif" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="js/cart.js"></script>
+    <script type="text/javascript">
+    //<![CDATA[
+        function openLightbox(evt, imgId, captionText) {
+            if (evt && evt.stopPropagation) { evt.stopPropagation(); }
+            var srcImg = document.getElementById(imgId);
+            var box = document.getElementById('img-lightbox');
+            var bigImg = document.getElementById('lightbox-img');
+            var cap = document.getElementById('lightbox-caption');
+            if (srcImg && box && bigImg) {
+                bigImg.src = srcImg.src;
+                if (cap) { cap.innerHTML = captionText || srcImg.alt || ''; }
+                box.className = 'open';
+            }
+        }
+        function closeLightbox() {
+            var box = document.getElementById('img-lightbox');
+            if (box) { box.className = ''; }
+        }
+        function updateVariantPrice(selectEl, priceId) {
+            var opt = selectEl.options[selectEl.selectedIndex];
+            var sale = parseFloat(opt.getAttribute('data-sale'));
+            var ori = opt.getAttribute('data-ori');
+            var priceEl = document.getElementById(priceId);
+            if (priceEl && !isNaN(sale)) {
+                if (ori && parseFloat(ori) > 0) {
+                    priceEl.innerHTML = '<span class="old-price">RM ' + Number(ori).toFixed(2) + '</span> RM ' + sale.toFixed(2);
+                } else {
+                    priceEl.innerHTML = 'RM ' + sale.toFixed(2);
+                }
+            }
+        }
+        function addVariantToCart(selectId, baseName) {
+            var selectEl = document.getElementById(selectId);
+            var opt = selectEl.options[selectEl.selectedIndex];
+            if (opt.disabled) {
+                alert("Sorry, this option is currently Out of Stock.");
+                return;
+            }
+            var sale = parseFloat(opt.getAttribute('data-sale'));
+            var label = opt.getAttribute('data-label') || opt.text;
+            addToCart(baseName + ' - ' + label, sale, '12.12 Sale');
+        }
+    //]]>
+    </script>
+</head>
+<body>
+
+    <div class="announcement-bar">
+        FREE SHIPPING across Peninsular Malaysia for orders above RM150! | Official Shopee Mall Partner (4.9&#9733; Rating &bull; 50k+ Sold)
+    </div>
+
+    <div id="top-brand-bar">
+        <div class="brand-left">
+            <a href="index.html"><img src="images/logo.jfif" alt="OTAKUYA Official Logo" class="brand-logo-img" /></a>
+            <span class="brand-tagline">Malaysia's Premier Gaming &amp; Tech Destination Since 2017</span>
+        </div>
+        <div class="top-right-actions">
+            <a href="javascript:void(0);" id="login-nav-btn" onclick="openLoginModal()" class="member-btn">Member Login</a>
+            <span id="member-welcome" class="member-badge" style="display:none;"></span>
+            <a href="javascript:void(0);" id="logout-nav-btn" onclick="logoutMember()" class="logout-btn" style="display:none;">Logout</a>
+            <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-btn">Visit Official Shopee Mall</a>
+        </div>
+    </div>
+
+    <div id="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li>
+    <a href="console.html?brand=switch">Products &#9662;</a>
+    <ul class="dropdown">
+        <li><a href="console.html?brand=switch">Nintendo Switch &amp; Switch 2</a></li>
+        <li><a href="console.html?brand=ps5">PlayStation (PS5 / PS4)</a></li>
+        <li><a href="console.html?brand=xbox">Xbox Series S / X</a></li>
+        <li><a href="games.html">Switch &amp; PS5 Games</a></li>
+        <li><a href="accessories.html">Gaming Audio &amp; Controllers</a></li>
+        <li><a href="furniture.html">Gaming Laptops</a></li>
+    </ul>
+</li>
+            <li><a href="hot-deals.html">12.12 Mega Sale</a></li>
+            <li><a href="pre-orders.html">Pre-Orders</a></li>
+            <li>
+                <a href="service.html">Services &#9662;</a>
+                <ul class="dropdown">
+                    <li><a href="service.html">Return &amp; 1-Year Warranty</a></li>
+                    <li><a href="trade-in.html">Payment &amp; Installments</a></li>
+                    <li><a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank">Shopee Official Store &#8599;</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="gallery.html">Others &#9662;</a>
+                <ul class="dropdown">
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="faq.html">FAQ &amp; Shipping</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </li>
+            <li><a href="javascript:void(0);" onclick="toggleCart()" class="cart-nav-btn">Cart (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </div>
+
+    <div id="container">
+        <div class="imp-layout">
+
+        <!-- LEFT SIDEBAR: Impulse-Style Filters -->
+        <!-- LEFT SIDEBAR: Search, Price & Availability Only -->
+        <aside class="imp-sidebar">
+            <h3 class="imp-title">Filters</h3>
+
+            <div class="imp-group">
+                <div class="imp-label">SEARCH</div>
+                <input type="text" id="console-search" class="imp-search" placeholder="Search consoles..." onkeyup="applyConsoleFilters()" />
+            </div>
+
+            <div class="imp-group">
+                <div class="imp-label">PRICE</div>
+                <div class="imp-price-head">
+                    <span>Max price</span>
+                    <strong id="console-price-val">RM 10,000</strong>
+                </div>
+                <input type="range" id="console-price-range" class="imp-slider" min="0" max="10000" step="100" value="10000" oninput="updateConsolePrice(this.value)" />
+                <div class="imp-price-bounds"><span>RM 0</span><span>RM 10,000</span></div>
+            </div>
+
+            <div class="imp-group">
+                <div class="imp-label">AVAILABILITY &amp; DEALS</div>
+                <label class="imp-check"><input type="checkbox" id="flt-preorder" onchange="applyConsoleFilters()" /> <span>Pre-Order</span></label>
+                <label class="imp-check"><input type="checkbox" id="flt-instock" onchange="applyConsoleFilters()" /> <span>In Stock Only</span></label>
+                <label class="imp-check"><input type="checkbox" id="flt-sale" onchange="applyConsoleFilters()" /> <span>On Sale / Discounted</span></label>
+            </div>
+
+            <button type="button" class="imp-reset-btn" onclick="resetConsoleFilters()">Reset Filters</button>
+        </aside>
+
+        <!-- RIGHT SIDE: Your Existing Console Sections -->
+        <main class="imp-main">
+            <div class="imp-toolbar">
+                <span id="console-count">Showing all consoles</span>
+            </div>
+
+            <!-- 1. NINTENDO SECTION -->
+<div class="brand-section" data-brand="nintendo">
+    <h2 class="section-title">Nintendo Switch &amp; Switch 2 Consoles (12.12 SALE)</h2>
+    <div class="switch-editorial-grid">
+           <!-- 1. Switch 2 Zelda Ocarina of Time Bundle -->
+            <div class="card">
+                <div><span class="badge tag-new">Switch 2</span><span class="badge in-stock">1 Year Warranty</span></div>
+                <div class="game-img-box" onclick="openLightbox(event,'img-sw2-zelda','Switch 2 Zelda: Ocarina of Time Bundle')">
+                    <img id="img-sw2-zelda" src="imagess/z1.jpeg" alt="Nintendo Switch 2 Zelda Ocarina of Time Bundle" />
+                </div>
+                <div class="thumb-row">
+                    <img src="imagess/z1.jpeg" alt="Zelda Bundle View 1" onclick="document.getElementById('img-sw2-zelda').src='imagess/z1.jpeg'" />
+                    <img src="imagess/z2.jpeg" alt="Zelda Bundle View 2" onclick="document.getElementById('img-sw2-zelda').src='imagess/z2.jpeg'" />
+                    <img src="imagess/z3.jpeg" alt="Zelda Bundle View 3" onclick="document.getElementById('img-sw2-zelda').src='imagess/z3.jpeg'" />
+                    <img src="imagess/z4.jpeg" alt="Zelda Bundle View 4" onclick="document.getElementById('img-sw2-zelda').src='imagess/z4.jpeg'" />
+                </div>
+                <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; Nintendo Switch 2 The Legend of Zelda: Ocarina of Time Bundle Console Set</h3>
+                <p style="font-size:12px;">1 Year Warranty | MY &amp; SG Sets Available</p>
+                <div class="card-bottom">
+                    <select id="sel-sw2-zelda" class="variant-select" onchange="updateVariantPrice(this,'price-sw2-zelda')">
+                        <option value="b-my" data-sale="2244.60" data-ori="3999.00" data-label="Zelda Bundle Only (Official MY Set)">Zelda Bundle Only - MY Set (RM 2,244.60)</option>
+                        <option value="b-sg" data-sale="2244.60" data-ori="3999.00" data-label="Zelda Bundle Only (Official SG Set)">Zelda Bundle Only - SG Set (RM 2,244.60)</option>
+                        <option value="vp-my" data-sale="2302.30" data-ori="4999.00" data-label="Bundle + Value Pack (Official MY Set)">Bundle + Value Pack - MY Set (RM 2,302.30)</option>
+                        <option value="vp-sg" data-sale="2302.30" data-ori="4999.00" data-label="Bundle + Value Pack (Official SG Set)">Bundle + Value Pack - SG Set (RM 2,302.30)</option>
+                    </select>
+                    <p id="price-sw2-zelda" class="price"><span class="old-price">RM 3999.00</span> RM 2244.60</p>
+                    <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-sw2-zelda','Switch 2 Zelda Ocarina Bundle')">Add to Cart</button>
+                    <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+                </div>
+            </div>
+
+            <!-- 2. Switch OLED Value Pack Bundle -->
+            <div class="card">
+                <div><span class="badge tag-sale">12.12 Sale</span><span class="badge in-stock">1 Year Warranty</span></div>
+                <div class="game-img-box" onclick="openLightbox(event,'img-oled-vp','Switch OLED Value Pack Bundle')">
+                    <img id="img-oled-vp" src="imagess/o1.jpeg" alt="Nintendo Switch OLED Value Pack Bundle" />
+                </div>
+                <div class="thumb-row">
+                    <img src="imagess/o1.jpeg" alt="Switch OLED Value Pack View 1" onclick="document.getElementById('img-oled-vp').src='images/o1.jpeg'" />
+                    <img src="imagess/o2.jpeg" alt="Switch OLED Value Pack View 2" onclick="document.getElementById('img-oled-vp').src='images/o2.jpeg'" />
+                    <img src="imagess/o3.jpeg" alt="Switch OLED Value Pack View 3" onclick="document.getElementById('img-oled-vp').src='images/o3.jpeg'" />
+                    <img src="imagess/o4.jpeg" alt="Switch OLED Value Pack View 4" onclick="document.getElementById('img-oled-vp').src='images/o4.jpeg'" />
+                </div>
+                <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; Nintendo Switch OLED Model Console With Value Pack Accessories Bundle</h3>
+                <p style="font-size:12px;">1 Year Warranty | White &amp; Neon Value Pack</p>
+                <div class="card-bottom">
+                    <select id="sel-oled-vp" class="variant-select" onchange="updateVariantPrice(this,'price-oled-vp')">
+                        <option value="w-off" data-sale="1220.88" data-ori="3899.00" data-label="Value Pack White (Official)">Value Pack (White) Official - RM 1,220.88</option>
+                        <option value="n-off" data-sale="1317.90" data-ori="3899.00" data-label="Value Pack Neon (Official)">Value Pack (Neon) Official - RM 1,317.90</option>
+                        <option value="w-sup" data-sale="1317.90" data-ori="3899.00" data-label="Value Pack White (Supplier)">Value Pack (White) Supplier - RM 1,317.90</option>
+                        <option value="n-sup" data-sale="1317.90" data-ori="3899.00" data-label="Value Pack Neon (Supplier)">Value Pack (Neon) Supplier - RM 1,317.90</option>
+                    </select>
+                    <p id="price-oled-vp" class="price"><span class="old-price">RM 3899.00</span> RM 1220.88</p>
+                    <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-oled-vp','Switch OLED Value Pack Bundle')">Add to Cart</button>
+                    <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+                </div>
+            </div>
+
+            <!-- 3. Switch V2 Neon / Sports Bundle -->
+            <div class="card">
+                <div><span class="badge tag-sale">12.12 Sale</span><span class="badge in-stock">Free Glass</span></div>
+                <div class="game-img-box" onclick="openLightbox(event,'img-sw-v2','Switch V2 Sports Bundle')">
+                    <img id="img-sw-v2" src="imagess/v1.jpeg" alt="Nintendo Switch V2 Sports Bundle" />
+                </div>
+                <div class="thumb-row">
+                    <img src="imagess/v1.jpeg" alt="Switch V2 Sports Bundle View 1" onclick="document.getElementById('img-sw-v2').src='imagess/v1.jpeg'" />
+                    <img src="imagess/v2.jpeg" alt="Switch V2 Sports Bundle View 2" onclick="document.getElementById('img-sw-v2').src='imagess/v2.jpeg'" />
+                    <img src="imagess/v3.jpeg" alt="Switch V2 Sports Bundle View 3" onclick="document.getElementById('img-sw-v2').src='imagess/v3.jpeg'" />
+                    <img src="imagess/v4.jpeg" alt="Switch V2 Sports Bundle View 4" onclick="document.getElementById('img-sw-v2').src='imagess/v4.jpeg'" />
+                </div>
+                <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; Nintendo Switch V2 Neon / Switch Sports Bundle Console + Free Tempered Glass</h3>
+                <p style="font-size:12px;">1 Year Warranty | Neon Red/Blue sets OOS</p>
+                <div class="card-bottom">
+                    <select id="sel-sw-v2" class="variant-select" onchange="updateVariantPrice(this,'price-sw-v2')">
+                        <option value="sp-off" data-sale="1102.40" data-ori="3899.00" data-label="Sports Bundle (1Y Official)">Sports Bundle (1Y Official) - RM 1,102.40</option>
+                        <option value="sp-sup" data-sale="1102.40" data-ori="3899.00" data-label="Sports Bundle (1Y Supplier)" disabled="disabled">Sports Bundle (1Y Supplier) - OOS</option>
+                        <option value="nb-sup" data-sale="1102.40" data-ori="3899.00" data-label="Neon Red Blue (1Y Supplier)" disabled="disabled">Neon Red Blue (1Y Supplier) - OOS</option>
+                        <option value="nb-off" data-sale="1102.40" data-ori="3899.00" data-label="Neon Red Blue (1Y Official)" disabled="disabled">Neon Red Blue (1Y Official) - OOS</option>
+                    </select>
+                    <p id="price-sw-v2" class="price"><span class="old-price">RM 3899.00</span> RM 1102.40</p>
+                    <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-sw-v2','Switch V2 Console Set')">Add to Cart</button>
+                    <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+                </div>
+            </div>
+
+            <!-- 3. Switch V2 Neon / Sports Bundle -->
+            <div class="card">
+                <div><span class="badge tag-sale">12.12 Sale</span><span class="badge in-stock">Free Glass</span></div>
+                <div class="game-img-box" onclick="openLightbox(event,'img-sw-v2','Switch V2 Sports Bundle')">
+                    <img id="img-sw-v2" src="imagess/ol1.jpeg" alt="Nintendo Switch V2 Sports Bundle" />
+                </div>
+                <div class="thumb-row">
+                    <img src="imagess/ol1.jpeg" alt="Switch V2 Sports Bundle View 1" onclick="document.getElementById('img-sw-v2').src='imagess/ol1.jpeg'" />
+                    <img src="imagess/ol2.jpeg" alt="Switch V2 Sports Bundle View 2" onclick="document.getElementById('img-sw-v2').src='imagess/ol2.jpeg'" />
+                    <img src="imagess/ol3.jpeg" alt="Switch V2 Sports Bundle View 3" onclick="document.getElementById('img-sw-v2').src='imagess/ol3.jpeg'" />
+                </div>
+                <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; Nintendo Switch V2 Neon / Switch Sports Bundle Console + Free Tempered Glass</h3>
+                <p style="font-size:12px;">1 Year Warranty | Neon Red/Blue sets OOS</p>
+                <div class="card-bottom">
+                    <select id="sel-sw-v2" class="variant-select" onchange="updateVariantPrice(this,'price-sw-v2')">
+                        <option value="sp-off" data-sale="1102.40" data-ori="3899.00" data-label="Sports Bundle (1Y Official)">Sports Bundle (1Y Official) - RM 1,102.40</option>
+                        <option value="sp-sup" data-sale="1102.40" data-ori="3899.00" data-label="Sports Bundle (1Y Supplier)" disabled="disabled">Sports Bundle (1Y Supplier) - OOS</option>
+                        <option value="nb-sup" data-sale="1102.40" data-ori="3899.00" data-label="Neon Red Blue (1Y Supplier)" disabled="disabled">Neon Red Blue (1Y Supplier) - OOS</option>
+                        <option value="nb-off" data-sale="1102.40" data-ori="3899.00" data-label="Neon Red Blue (1Y Official)" disabled="disabled">Neon Red Blue (1Y Official) - OOS</option>
+                    </select>
+                    <p id="price-sw-v2" class="price"><span class="old-price">RM 3899.00</span> RM 1102.40</p>
+                    <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-sw-v2','Switch V2 Console Set')">Add to Cart</button>
+                    <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+                </div>
+            </div>
+
+           <!-- 5. Switch 2 Mario Kart World / Pokopia / Zelda / Basic -->
+            <div class="card">
+                <div><span class="badge tag-new">Switch 2</span><span class="badge in-stock">1 Year Warranty</span></div>
+                <div class="game-img-box" onclick="openLightbox(event,'img-sw2-mkw','Switch 2 Bundle Console Set')">
+                    <img id="img-sw2-mkw" src="imagess/m1.jpeg" alt="Nintendo Switch 2 Mario Kart World Bundle" />
+                </div>
+                <div class="thumb-row">
+                    <img src="imagess/m1.jpeg" alt="Switch 2 Bundle View 1" onclick="document.getElementById('img-sw2-mkw').src='imagess/m1.jpeg'" />
+                    <img src="imagess/m2.jpeg" alt="Switch 2 Bundle View 2" onclick="document.getElementById('img-sw2-mkw').src='imagess/m2.jpeg'" />
+                    <img src="imagess/m3.jpeg" alt="Switch 2 Bundle View 3" onclick="document.getElementById('img-sw2-mkw').src='imagess/m3.jpeg'" />
+                    <img src="imagess/m4.jpeg" alt="Switch 2 Bundle View 4" onclick="document.getElementById('img-sw2-mkw').src='imagess/m4.jpeg'" />
+                    <img src="imagess/m5.jpeg" alt="Switch 2 Bundle View 5" onclick="document.getElementById('img-sw2-mkw').src='imagess/m5.jpeg'" />
+                    <img src="imagess/m6.jpeg" alt="Switch 2 Bundle View 6" onclick="document.getElementById('img-sw2-mkw').src='imagess/m6.jpeg'" />
+                    <img src="imagess/m7.jpeg" alt="Switch 2 Bundle View 7" onclick="document.getElementById('img-sw2-mkw').src='imagess/m7.jpeg'" />
+                    <img src="imagess/m8.jpeg" alt="Switch 2 Bundle View 8" onclick="document.getElementById('img-sw2-mkw').src='imagess/m8.jpeg'" />
+                    <img src="imagess/m9.jpeg" alt="Switch 2 Bundle View 9" onclick="document.getElementById('img-sw2-mkw').src='imagess/m9.jpeg'" />
+                    <img src="imagess/m10.jpeg" alt="Switch 2 Bundle View 10" onclick="document.getElementById('img-sw2-mkw').src='imagess/m10.jpeg'" />
+                    <img src="imagess/m11.jpeg" alt="Switch 2 Bundle View 11" onclick="document.getElementById('img-sw2-mkw').src='imagess/m11.jpeg'" />
+                    <img src="imagess/m12.jpeg" alt="Switch 2 Bundle View 12" onclick="document.getElementById('img-sw2-mkw').src='imagess/m12.jpeg'" />
+                    <img src="imagess/m13.jpeg" alt="Switch 2 Bundle View 13" onclick="document.getElementById('img-sw2-mkw').src='imagess/m13.jpeg'" />
+                    <img src="imagess/m14.jpeg" alt="Switch 2 Bundle View 14" onclick="document.getElementById('img-sw2-mkw').src='imagess/m14.jpeg'" />
+                    <img src="imagess/m15.jpeg" alt="Switch 2 Bundle View 15" onclick="document.getElementById('img-sw2-mkw').src='imagess/m15.jpeg'" />
+                    <img src="imagess/m16.jpeg" alt="Switch 2 Bundle View 16" onclick="document.getElementById('img-sw2-mkw').src='imagess/m16.jpeg'" />
+                    <img src="imagess/m17.jpeg" alt="Switch 2 Bundle View 17" onclick="document.getElementById('img-sw2-mkw').src='imagess/m17.jpeg'" />
+                </div>
+                <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; Nintendo Switch 2 Mario Kart World Bundle Pokopia / Zelda Ocarina Time / Basic Console Set</h3>
+                <p style="font-size:12px;">1 Year Warranty | MY &amp; SG Editions</p>
+                <div class="card-bottom">
+                    <select id="sel-sw2-mkw" class="variant-select" onchange="updateVariantPrice(this,'price-sw2-mkw')">
+                        <option value="mkd-my" data-sale="2541.50" data-ori="6999.00" data-label="MK Digital Bundle (MY Set)">MK Digital Bundle - MY Set (RM 2,541.50)</option>
+                        <option value="mkd-sg" data-sale="2541.50" data-ori="6999.00" data-label="MK Digital Bundle (SG Set)" disabled="disabled">MK Digital Bundle - SG Set (OOS)</option>
+                        <option value="mkdvp-my" data-sale="2599.30" data-ori="6999.00" data-label="MK Digital VP (MY Set)">MK Digital VP - MY Set (RM 2,599.30)</option>
+                        <option value="mkdvp-sg" data-sale="2599.30" data-ori="6999.00" data-label="MK Digital VP (SG Set)" disabled="disabled">MK Digital VP - SG Set (OOS)</option>
+                        <option value="mkdrp-my" data-sale="2657.00" data-ori="6999.00" data-label="MK Digital Racepack (MY Set)">MK Digital Racepack - MY Set (RM 2,657.00)</option>
+                        <option value="mkdrp-sg" data-sale="2657.00" data-ori="6999.00" data-label="MK Digital Racepack (SG Set)" disabled="disabled">MK Digital Racepack - SG Set (OOS)</option>
+                        <option value="bas-my" data-sale="2349.10" data-ori="6999.00" data-label="Basic Set Official (MY Set)">Basic Set - MY Set (RM 2,349.10)</option>
+                        <option value="bas-sg" data-sale="2349.10" data-ori="6999.00" data-label="Basic Set Official (SG Set)">Basic Set - SG Set (RM 2,349.10)</option>
+                        <option value="basvp-my" data-sale="2406.90" data-ori="6999.00" data-label="Basic Set Value Pack (MY Set)">Basic Set Value Pack - MY Set (RM 2,406.90)</option>
+                        <option value="basvp-sg" data-sale="2406.90" data-ori="6999.00" data-label="Basic Set Value Pack (SG Set)">Basic Set Value Pack - SG Set (RM 2,406.90)</option>
+                        <option value="basrp-my" data-sale="2464.60" data-ori="6999.00" data-label="Basic Set Racer Pack (MY Set)">Basic Set Racer Pack - MY Set (RM 2,464.60)</option>
+                        <option value="basrp-sg" data-sale="2464.60" data-ori="6999.00" data-label="Basic Set Racer Pack (SG Set)">Basic Set Racer Pack - SG Set (RM 2,464.60)</option>
+                        <option value="zel-my" data-sale="2657.00" data-ori="6999.00" data-label="Zelda Physical (MY Set)">Zelda Physical - MY Set (RM 2,657.00)</option>
+                        <option value="zel-sg" data-sale="2657.00" data-ori="6999.00" data-label="Zelda Physical (SG Set)">Zelda Physical - SG Set (RM 2,657.00)</option>
+                        <option value="zelvp-my" data-sale="2714.70" data-ori="6999.00" data-label="Zelda Physical VP (MY Set)">Zelda Physical VP - MY Set (RM 2,714.70)</option>
+                        <option value="zelvp-sg" data-sale="2714.70" data-ori="6999.00" data-label="Zelda Physical VP (SG Set)">Zelda Physical VP - SG Set (RM 2,714.70)</option>
+                        <option value="mkp-my" data-sale="2647.40" data-ori="6999.00" data-label="Mario Kart Physical (MY Set)">MK Physical - MY Set (RM 2,647.40)</option>
+                        <option value="mkp-sg" data-sale="2647.40" data-ori="6999.00" data-label="Mario Kart Physical (SG Set)">MK Physical - SG Set (RM 2,647.40)</option>
+                        <option value="mkpvp-my" data-sale="2705.10" data-ori="6999.00" data-label="MK Physical VP (MY Set)">MK Physical VP - MY Set (RM 2,705.10)</option>
+                        <option value="mkpvp-sg" data-sale="2705.10" data-ori="6999.00" data-label="MK Physical VP (SG Set)">MK Physical VP - SG Set (RM 2,705.10)</option>
+                        <option value="mkprp-my" data-sale="2762.80" data-ori="6999.00" data-label="MK Physical Racepack (MY Set)">MK Physical Racepack - MY Set (RM 2,762.80)</option>
+                        <option value="mkprp-sg" data-sale="2762.80" data-ori="6999.00" data-label="MK Physical Racepack (SG Set)">MK Physical Racepack - SG Set (RM 2,762.80)</option>
+                        <option value="pok-my" data-sale="2608.90" data-ori="6999.00" data-label="Pokopia Physical (MY Set)">Pokopia Physical - MY Set (RM 2,608.90)</option>
+                        <option value="pok-sg" data-sale="2608.90" data-ori="6999.00" data-label="Pokopia Physical (SG Set)">Pokopia Physical - SG Set (RM 2,608.90)</option>
+                        <option value="pokvp-my" data-sale="2666.60" data-ori="6999.00" data-label="Pokopia Physical VP (MY Set)">Pokopia Physical VP - MY Set (RM 2,666.60)</option>
+                        <option value="pokvp-sg" data-sale="2666.60" data-ori="6999.00" data-label="Pokopia Physical VP (SG Set)">Pokopia Physical VP - SG Set (RM 2,666.60)</option>
+                        <option value="pkmn-my" data-sale="2608.90" data-ori="6999.00" data-label="Pokemon Physical (MY/SG)" disabled="disabled">Pokemon Physical MY/SG (OOS)</option>
+                        <option value="pkmnvp-my" data-sale="2666.60" data-ori="6999.00" data-label="Pokemon Physical VP (MY/SG)" disabled="disabled">Pokemon Physical VP MY/SG (OOS)</option>
+                    </select>
+                    <p id="price-sw2-mkw" class="price"><span class="old-price">RM 6999.00</span> RM 2541.50</p>
+                    <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-sw2-mkw','Nintendo Switch 2 Bundle Set')">Add to Cart</button>
+                    <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+                </div>
+            </div>
+            <!-- 6. Switch 2 The Legend of Zelda 40th Anniversary Edition (Full Payment & Reserved Stock) -->
+            <div class="card">
+                <div><span class="badge tag-new">Switch 2</span><span class="badge in-stock">40th Anniversary</span></div>
+                <div class="game-img-box" onclick="openLightbox(event,'img-sw2-z40','Switch 2 Zelda 40th Anniversary Edition')">
+                    <img id="img-sw2-z40" src="imagess/401.jpeg" alt="Nintendo Switch 2 The Legend of Zelda 40th Anniversary Edition Console" />
+                </div>
+                <div class="thumb-row">
+                    <img src="imagess/401.jpeg" alt="Zelda 40th Anniversary View 1" onclick="document.getElementById('img-sw2-z40').src='imagess/401.jpeg'" />
+                    <img src="imagess/402.jpeg" alt="Zelda 40th Anniversary View 2" onclick="document.getElementById('img-sw2-z40').src='imagess/402.jpeg'" />
+                    <img src="imagess/403.jpeg" alt="Zelda 40th Anniversary View 3" onclick="document.getElementById('img-sw2-z40').src='imagess/403.jpeg'" />
+                    <img src="imagess/404.jpeg" alt="Zelda 40th Anniversary View 4" onclick="document.getElementById('img-sw2-z40').src='imagess/404.jpeg'" />
+                    <img src="imagess/405.jpeg" alt="Zelda 40th Anniversary View 5" onclick="document.getElementById('img-sw2-z40').src='imagess/405.jpeg'" />
+                </div>
+                <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; Nintendo Switch 2 The Legend of Zelda 40th Anniversary Edition Console</h3>
+                <p style="font-size:12px;">Full Payment Only | Reserved Stock Currently N/A</p>
+                <div class="card-bottom">
+                    <select id="sel-sw2-z40" class="variant-select" onchange="updateVariantPrice(this,'price-sw2-z40')">
+                        <option value="co-fp" data-sale="2422.28" data-ori="3999.00" data-label="Console Only (Full Payment Only)">Console Only - Full Payment Only (RM 2,422.28)</option>
+                        <option value="co-rs" data-sale="2422.28" data-ori="3999.00" data-label="Console Only (Reserved Stock)" disabled="disabled">Console Only - Reserved Stock (N/A)</option>
+                        <option value="vp-fp" data-sale="2478.35" data-ori="4199.00" data-label="Console Value Pack (Full Payment Only)">Console Value Pack - Full Payment Only (RM 2,478.35)</option>
+                        <option value="vp-rs" data-sale="2478.35" data-ori="4199.00" data-label="Console Value Pack (Reserved Stock)" disabled="disabled">Console Value Pack - Reserved Stock (N/A)</option>
+                        <option value="ct-fp" data-sale="2441.00" data-ori="4099.00" data-label="Console + Tumbler (Full Payment Only)">Console + Tumbler - Full Payment Only (RM 2,441.00)</option>
+                        <option value="ct-rs" data-sale="2441.00" data-ori="4099.00" data-label="Console + Tumbler (Reserved Stock)" disabled="disabled">Console + Tumbler - Reserved Stock (N/A)</option>
+                        <option value="vpt-fp" data-sale="2496.97" data-ori="4299.00" data-label="Console VP + Tumbler (Full Payment Only)">Console VP + Tumbler - Full Payment Only (RM 2,496.97)</option>
+                        <option value="vpt-rs" data-sale="2496.97" data-ori="4299.00" data-label="Console VP + Tumbler (Reserved Stock)" disabled="disabled">Console VP + Tumbler - Reserved Stock (N/A)</option>
+                    </select>
+                    <p id="price-sw2-z40" class="price"><span class="old-price">RM 3999.00</span> RM 2422.28</p>
+                    <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-sw2-z40','Switch 2 Zelda 40th Anniversary Edition')">Add to Cart</button>
+                    <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+                </div>
+            </div>
+
+            <!-- 7. Switch 2 The Legend of Zelda 40th Anniversary Edition Console (Collector's / RM 5899.00) -->
+            <div class="card">
+                <div><span class="badge tag-new">Switch 2</span><span class="badge tag-sale">12.12 Sale</span></div>
+                <div class="game-img-box" onclick="openLightbox(event,'img-sw2-z40-ed','Switch 2 Zelda 40th Anniversary Edition Console')">
+                    <img id="img-sw2-z40-ed" src="imagess/ed1.jpeg" alt="Nintendo Switch 2 The Legend of Zelda 40th Anniversary Edition Console" />
+                </div>
+                <div class="thumb-row">
+                    <img src="imagess/ed1.jpeg" alt="Zelda 40th Edition View 1" onclick="document.getElementById('img-sw2-z40-ed').src='imagess/ed1.jpeg'" />
+                    <img src="imagess/ed2.jpeg" alt="Zelda 40th Edition View 2" onclick="document.getElementById('img-sw2-z40-ed').src='imagess/ed2.jpeg'" />
+                    <img src="imagess/ed3.jpeg" alt="Zelda 40th Edition View 3" onclick="document.getElementById('img-sw2-z40-ed').src='imagess/ed3.jpeg'" />
+                    <img src="imagess/ed4.jpeg" alt="Zelda 40th Edition View 4" onclick="document.getElementById('img-sw2-z40-ed').src='imagess/ed4.jpeg'" />
+                    <img src="imagess/ed5.jpeg" alt="Zelda 40th Edition View 5" onclick="document.getElementById('img-sw2-z40-ed').src='imagess/ed5.jpeg'" />
+                    <img src="imagess/ed6.jpeg" alt="Zelda 40th Edition View 6" onclick="document.getElementById('img-sw2-z40-ed').src='imagess/ed6.jpeg'" />
+                    <img src="imagess/ed7.jpeg" alt="Zelda 40th Edition View 7" onclick="document.getElementById('img-sw2-z40-ed').src='imagess/ed7.jpeg'" />
+                </div>
+                <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; Nintendo Switch 2 The Legend of Zelda 40th Anniversary Edition Console</h3>
+                <p style="font-size:12px;">Limited Anniversary Edition | Official Set</p>
+                <div class="card-bottom">
+                    <p id="price-sw2-z40-ed" class="price">RM 5899.00</p>
+                    <button type="button" class="shopee-btn" onclick="addProductToCart(this)">Add to Cart</button>
+                    <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+                </div>
+            </div>
+
+        </div>
+</div>
+
+        <div class="brand-section" data-brand="xbox">
+    <h2 class="section-title">Microsoft Xbox Consoles (12.12 SALE)</h2>
+    <div class="switch-editorial-grid">
+            <div class="card">
+                <div><span class="badge tag-sale">12.12 Sale</span><span class="badge in-stock">1 Year Warranty</span></div>
+                <div class="game-img-box" onclick="openLightbox(event,'img-xbox','Microsoft Xbox Series S / Series X')">
+                    <img id="img-xbox" src="imagess/xbox1.jpeg" alt="Microsoft Xbox Series S Series X" />
+                </div>
+                <div class="thumb-row">
+                    <img src="imagess/xbox1.jpeg" alt="Microsoft Xbox View 1" onclick="document.getElementById('img-xbox').src='imagess/xbox1.jpeg'" />
+                    <img src="imagess/xbox2.jpeg" alt="Microsoft Xbox View 2" onclick="document.getElementById('img-xbox').src='imagess/xbox2.jpeg'" />
+                    <img src="imagess/xbox3.jpeg" alt="Microsoft Xbox View 3" onclick="document.getElementById('img-xbox').src='imagess/xbox3.jpeg'" />
+                    <img src="imagess/xbox4.jpeg" alt="Microsoft Xbox View 4" onclick="document.getElementById('img-xbox').src='imagess/xbox4.jpeg'" />
+                    <img src="imagess/xbox5.jpeg" alt="Microsoft Xbox View 5" onclick="document.getElementById('img-xbox').src='imagess/xbox5.jpeg'" />
+                    <img src="imagess/xbox6.jpeg" alt="Microsoft Xbox View 6" onclick="document.getElementById('img-xbox').src='imagess/xbox6.jpeg'" />
+                    <img src="imagess/xbox7.jpeg" alt="Microsoft Xbox View 7" onclick="document.getElementById('img-xbox').src='imagess/xbox7.jpeg'" />
+                    <img src="imagess/xbox8.jpeg" alt="Microsoft Xbox View 8" onclick="document.getElementById('img-xbox').src='imagess/xbox8.jpeg'" />
+                    <img src="imagess/xbox9.jpeg" alt="Microsoft Xbox View 9" onclick="document.getElementById('img-xbox').src='imagess/xbox9.jpeg'" />
+                </div>
+                <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; Microsoft XBOX Series S 512GB / Series X 1TB Console (1 Year Warranty)</h3>
+                <p style="font-size:12px;">3 Months Supplier Warranty options</p>
+                <div class="card-bottom">
+                    <select id="sel-xbox" class="variant-select" onchange="updateVariantPrice(this,'price-xbox')">
+                        <option value="s1tb-w" data-sale="3006.00" data-ori="3999.00" data-label="Series S 1TB White (3M Supplier)">Series S 1TB White (3M Sup) - RM 3,006.00</option>
+                        <option value="s1tb-b" data-sale="2699.00" data-ori="3999.00" data-label="Series S 1TB Black">Series S 1TB Black - RM 2,699.00</option>
+                        <option value="xd-f" data-sale="3976.00" data-ori="3999.00" data-label="Series X Disc Forza" disabled="disabled">Series X Disc - Forza (OOS)</option>
+                        <option value="xd-b" data-sale="3976.00" data-ori="" data-label="Series X Disc Black (3M Supplier)">Series X Disc Black (3M Sup) - RM 3,976.00</option>
+                        <option value="xdig-w" data-sale="3636.00" data-ori="" data-label="Series X Digital White (3M Supplier)">Series X Digital White (3M Sup) - RM 3,636.00</option>
+                        <option value="s512-w" data-sale="3636.00" data-ori="" data-label="Series S 512GB White (3M Supplier)">Series S 512GB White (3M Sup) - RM 3,636.00</option>
+                    </select>
+                    <p id="price-xbox" class="price"><span class="old-price">RM 3999.00</span> RM 3006.00</p>
+                    <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-xbox','Microsoft Xbox Console')">Add to Cart</button>
+                    <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+                </div>
+            </div>
+        </div>
+</div>
+
+         <!-- 3. PS5 SECTION -->
+<div class="brand-section" data-brand="ps5">
+    <h2 class="section-title">PlayStation (PS5 / PS4) Consoles (12.12 SALE)</h2>
+    <div style="display:flex; flex-direction:column; gap:24px;"></div>
+
+    <!-- 1. PS5 Pro / Slim Disc / Digital / 30th Anniversary -->
+    <div class="card ps5-card">
+        <div class="ps5-media">
+            <div class="ps5-badges"><span class="badge tag-sale">12.12 Sale</span><span class="badge in-stock">1 Year Warranty</span></div>
+            <div class="game-img-box" onclick="openLightbox(event,'img-ps5-all','PS5 Pro / Slim / Digital / 30th Anniv')">
+                <img id="img-ps5-all" src="imagess/ps51.jpeg" alt="PS5 Pro Slim Digital 30th Anniversary" />
+            </div>
+            <div class="thumb-row ps5-thumbs">
+                <img src="imagess/ps51.jpeg" alt="PS5 View 1" onclick="document.getElementById('img-ps5-all').src='imagess/ps51.jpeg'" />
+                <img src="imagess/ps52.jpeg" alt="PS5 View 2" onclick="document.getElementById('img-ps5-all').src='imagess/ps52.jpeg'" />
+                <img src="imagess/ps53.jpeg" alt="PS5 View 3" onclick="document.getElementById('img-ps5-all').src='imagess/ps53.jpeg'" />
+                <img src="imagess/ps54.jpeg" alt="PS5 View 4" onclick="document.getElementById('img-ps5-all').src='imagess/ps54.jpeg'" />
+                <img src="imagess/ps55.jpeg" alt="PS5 View 5" onclick="document.getElementById('img-ps5-all').src='imagess/ps55.jpeg'" />
+                <img src="imagess/ps56.jpeg" alt="PS5 View 6" onclick="document.getElementById('img-ps5-all').src='imagess/ps56.jpeg'" />
+                <img src="imagess/ps57.jpeg" alt="PS5 View 7" onclick="document.getElementById('img-ps5-all').src='imagess/ps57.jpeg'" />
+                <img src="imagess/ps58.jpeg" alt="PS5 View 8" onclick="document.getElementById('img-ps5-all').src='imagess/ps58.jpeg'" />
+                <img src="imagess/ps59.jpeg" alt="PS5 View 9" onclick="document.getElementById('img-ps5-all').src='imagess/ps59.jpeg'" />
+                <img src="imagess/ps510.jpeg" alt="PS5 View 10" onclick="document.getElementById('img-ps5-all').src='imagess/ps510.jpeg'" />
+                <img src="imagess/ps511.jpeg" alt="PS5 View 11" onclick="document.getElementById('img-ps5-all').src='imagess/ps511.jpeg'" />
+                <img src="imagess/ps512.jpeg" alt="PS5 View 12" onclick="document.getElementById('img-ps5-all').src='imagess/ps512.jpeg'" />
+                <img src="imagess/ps513.jpeg" alt="PS5 View 13" onclick="document.getElementById('img-ps5-all').src='imagess/ps513.jpeg'" />
+                <img src="imagess/ps514.jpeg" alt="PS5 View 14" onclick="document.getElementById('img-ps5-all').src='imagess/ps514.jpeg'" />
+                <img src="imagess/ps515.jpeg" alt="PS5 View 15" onclick="document.getElementById('img-ps5-all').src='imagess/ps515.jpeg'" />
+                <img src="imagess/ps516.jpeg" alt="PS5 View 16" onclick="document.getElementById('img-ps5-all').src='imagess/ps516.jpeg'" />
+                <img src="imagess/ps517.jpeg" alt="PS5 View 17" onclick="document.getElementById('img-ps5-all').src='imagess/ps517.jpeg'" />
+                <img src="imagess/ps518.jpeg" alt="PS5 View 18" onclick="document.getElementById('img-ps5-all').src='imagess/ps518.jpeg'" />
+                <img src="imagess/ps519.jpeg" alt="PS5 View 19" onclick="document.getElementById('img-ps5-all').src='imagess/ps519.jpeg'" />
+                <img src="imagess/ps520.jpeg" alt="PS5 View 20" onclick="document.getElementById('img-ps5-all').src='imagess/ps520.jpeg'" />
+                <img src="imagess/ps521.jpeg" alt="PS5 View 21" onclick="document.getElementById('img-ps5-all').src='imagess/ps521.jpeg'" />
+                <img src="imagess/ps522.jpeg" alt="PS5 View 22" onclick="document.getElementById('img-ps5-all').src='imagess/ps522.jpeg'" />
+            </div>
+        </div>
+        <div class="ps5-info">
+            <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; PS5 Playstation 5 PS5 PRO / PS5 Slim Disc / PS5 Digital Version / PS5 30th Anniversary Slim</h3>
+            <p class="ps5-sub">1 Year Warranty | Select Edition &amp; Warranty</p>
+            <div class="card-bottom">
+                <select id="sel-ps5-all" class="variant-select" onchange="updateVariantPrice(this,'price-ps5-all')">
+                    <option value="wolv-6" data-sale="4326.00" data-ori="" data-label="PS5 Digital Wolverine (Sup 6M)">Digital Wolverine - Sup 6M (RM 4,326.00)</option>
+                    <option value="wolv-12" data-sale="4376.00" data-ori="" data-label="PS5 Digital Wolverine (Sup 12M)">Digital Wolverine - Sup 12M (RM 4,376.00)</option>
+                    <option value="wolv-my" data-sale="4376.00" data-ori="" data-label="PS5 Digital Wolverine (MY 15M)">Digital Wolverine - MY 15M (RM 4,376.00)</option>
+                    <option value="30th-6" data-sale="3676.00" data-ori="" data-label="PS5 Slim 30th (Sup 6M)">Slim 30th Anniv - Sup 6M (RM 3,676.00)</option>
+                    <option value="30th-12" data-sale="3676.00" data-ori="" data-label="PS5 Slim 30th (Sup 12M)">Slim 30th Anniv - Sup 12M (RM 3,676.00)</option>
+                    <option value="30th-my" data-sale="3676.00" data-ori="" data-label="PS5 Slim 30th (MY 15M)" disabled="disabled">Slim 30th Anniv - MY 15M (OOS)</option>
+                    <option value="goy" data-sale="0" data-ori="" data-label="PS5 GOY Bundle Disc" disabled="disabled">PS5 GOY Bundle Disc (OOS)</option>
+                    <option value="prod-6" data-sale="8086.00" data-ori="" data-label="PS5 Pro Disc 2TB (Sup 6M)">Pro Disc 2TB - Sup 6M (RM 8,086.00)</option>
+                    <option value="prod-12" data-sale="8136.00" data-ori="" data-label="PS5 Pro Disc 2TB (Sup 12M)">Pro Disc 2TB - Sup 12M (RM 8,136.00)</option>
+                    <option value="prod-my" data-sale="8136.00" data-ori="" data-label="PS5 Pro Disc 2TB (MY 15M)" disabled="disabled">Pro Disc 2TB - MY 15M (OOS)</option>
+                    <option value="prod2-6" data-sale="8386.00" data-ori="" data-label="PS5 Pro Disc 2DS (Sup 6M)">Pro Disc (2DS) - Sup 6M (RM 8,386.00)</option>
+                    <option value="prod2-12" data-sale="8436.00" data-ori="" data-label="PS5 Pro Disc 2DS (Sup 12M)">Pro Disc (2DS) - Sup 12M (RM 8,436.00)</option>
+                    <option value="prod2-my" data-sale="8436.00" data-ori="" data-label="PS5 Pro Disc 2DS (MY 15M)" disabled="disabled">Pro Disc (2DS) - MY 15M (OOS)</option>
+                    <option value="prodig-6" data-sale="7586.00" data-ori="" data-label="PS5 Pro Digital 2TB (Sup 6M)">Pro Digital 2TB - Sup 6M (RM 7,586.00)</option>
+                    <option value="prodig-12" data-sale="7636.00" data-ori="" data-label="PS5 Pro Digital 2TB (Sup 12M)">Pro Digital 2TB - Sup 12M (RM 7,636.00)</option>
+                    <option value="prodig-my" data-sale="7876.00" data-ori="" data-label="PS5 Pro Digital 2TB (MY 15M)">Pro Digital 2TB - MY 15M (RM 7,876.00)</option>
+                    <option value="prodig2-6" data-sale="7886.00" data-ori="" data-label="PS5 Pro Digital 2DS (Sup 6M)">Pro Digital (2DS) - Sup 6M (RM 7,886.00)</option>
+                    <option value="prodig2-12" data-sale="7936.00" data-ori="" data-label="PS5 Pro Digital 2DS (Sup 12M)">Pro Digital (2DS) - Sup 12M (RM 7,936.00)</option>
+                    <option value="prodig2-my" data-sale="7936.00" data-ori="" data-label="PS5 Pro Digital 2DS (MY 15M)" disabled="disabled">Pro Digital (2DS) - MY 15M (OOS)</option>
+                    <option value="dig1-6" data-sale="3926.00" data-ori="" data-label="PS5 Digital 1TB (Sup 6M)">Digital 1TB - Sup 6M (RM 3,926.00)</option>
+                    <option value="dig1-12" data-sale="3976.00" data-ori="" data-label="PS5 Digital 1TB (Sup 12M)">Digital 1TB - Sup 12M (RM 3,976.00)</option>
+                    <option value="dig1-my" data-sale="3976.00" data-ori="" data-label="PS5 Digital 1TB (MY 15M)" disabled="disabled">Digital 1TB - MY 15M (OOS)</option>
+                    <option value="dig12-6" data-sale="4226.00" data-ori="" data-label="PS5 Digital 1TB 2DS (Sup 6M)">Digital 1TB (2DS) - Sup 6M (RM 4,226.00)</option>
+                    <option value="dig12-12" data-sale="4276.00" data-ori="" data-label="PS5 Digital 1TB 2DS (Sup 12M)">Digital 1TB (2DS) - Sup 12M (RM 4,276.00)</option>
+                    <option value="dig12-my" data-sale="4276.00" data-ori="" data-label="PS5 Digital 1TB 2DS (MY 15M)" disabled="disabled">Digital 1TB (2DS) - MY 15M (OOS)</option>
+                    <option value="dig825-6" data-sale="3876.00" data-ori="" data-label="PS5 Digital 825GB (Sup 6M)">Digital 825GB - Sup 6M (RM 3,876.00)</option>
+                    <option value="dig825-12" data-sale="3926.00" data-ori="" data-label="PS5 Digital 825GB (Sup 12M)">Digital 825GB - Sup 12M (RM 3,926.00)</option>
+                    <option value="dig825-my" data-sale="4326.00" data-ori="" data-label="PS5 Digital 825GB (MY 15M)">Digital 825GB - MY 15M (RM 4,326.00)</option>
+                    <option value="dig8252-6" data-sale="4176.00" data-ori="" data-label="PS5 Digital 825GB 2DS (Sup 6M)">Digital 825GB (2DS) - Sup 6M (RM 4,176.00)</option>
+                    <option value="dig8252-12" data-sale="4226.00" data-ori="" data-label="PS5 Digital 825GB 2DS (Sup 12M)">Digital 825GB (2DS) - Sup 12M (RM 4,226.00)</option>
+                    <option value="dig8252-my" data-sale="9996.00" data-ori="" data-label="PS5 Digital 825GB 2DS (MY 15M)">Digital 825GB (2DS) - MY 15M (RM 9,996.00)</option>
+                    <option value="disc1-6" data-sale="4856.00" data-ori="" data-label="PS5 Disc 1TB (Sup 6M)">Disc 1TB - Sup 6M (RM 4,856.00)</option>
+                    <option value="disc1-12" data-sale="4906.00" data-ori="" data-label="PS5 Disc 1TB (Sup 12M)">Disc 1TB - Sup 12M (RM 4,906.00)</option>
+                    <option value="disc1-my" data-sale="5206.00" data-ori="" data-label="PS5 Disc 1TB (MY 15M)">Disc 1TB - MY 15M (RM 5,206.00)</option>
+                    <option value="disc12-6" data-sale="5156.00" data-ori="" data-label="PS5 Disc 1TB 2DS (Sup 6M)">Disc 1TB (2DS) - Sup 6M (RM 5,156.00)</option>
+                    <option value="disc12-12" data-sale="5206.00" data-ori="" data-label="PS5 Disc 1TB 2DS (Sup 12M)">Disc 1TB (2DS) - Sup 12M (RM 5,206.00)</option>
+                    <option value="disc12-my" data-sale="5206.00" data-ori="" data-label="PS5 Disc 1TB 2DS (MY 15M)" disabled="disabled">Disc 1TB (2DS) - MY 15M (OOS)</option>
+                </select>
+                <p id="price-ps5-all" class="price">RM 4326.00</p>
+                <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-ps5-all','PlayStation 5 Console')">Add to Cart</button>
+                <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. PlayStation 5 Asia Set -->
+    <div class="card ps5-card">
+        <div class="ps5-media">
+            <div class="ps5-badges"><span class="badge tag-bestseller">KO Deal</span><span class="badge in-stock">In Stock</span></div>
+            <div class="game-img-box" onclick="openLightbox(event,'img-ps5-ko','PS5 Slim Disc Asia Set (1TB)')">
+                <img id="img-ps5-ko" src="imagess/asia1.jpeg" alt="PS5 Slim Disc Version Asia Set 1TB" />
+            </div>
+            <div class="thumb-row ps5-thumbs">
+                <img src="imagess/asia1.jpeg" alt="PS5 Slim Disc Asia Set View 1" onclick="document.getElementById('img-ps5-ko').src='imagess/asia1.jpeg'" />
+                <img src="imagess/asia2.jpeg" alt="PS5 Slim Disc Asia Set View 2" onclick="document.getElementById('img-ps5-ko').src='imagess/asia2.jpeg'" />
+                <img src="imagess/asia3.jpeg" alt="PS5 Slim Disc Asia Set View 3" onclick="document.getElementById('img-ps5-ko').src='imagess/asia3.jpeg'" />
+            </div>
+        </div>
+        <div class="ps5-info">
+            <h3><span class="mall-tag">Mall</span> &#12304;KO Deal&#12305; PS5 Playstation 5 PS5 Slim Disc Version Asia Set (1TB)</h3>
+            <p class="ps5-sub">Asia Set | 1TB SSD Storage</p>
+            <div class="card-bottom">
+                <p class="price">RM 8999.00</p>
+                <button type="button" class="shopee-btn" onclick="addToCart('PS5 Slim Disc Version Asia Set (1TB)', 8999.00, 'KO Deal')">Add to Cart</button>
+                <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. PS5 Pro Advanced Ray Tracing & AI Upscaling (2TB) -->
+    <div class="card ps5-card">
+        <div class="ps5-media">
+            <div class="ps5-badges"><span class="badge tag-sale">12.12 Sale</span><span class="badge tag-new">2TB SSD</span></div>
+            <div class="game-img-box" onclick="openLightbox(event,'img-ps5-pro-2tb','PS5 Pro Advanced Ray Tracing &amp; AI Upscaling (2TB)')">
+                <img id="img-ps5-pro-2tb" src="imagess/2tb1.jpeg" alt="PlayStation 5 Pro 2TB Console" />
+            </div>
+            <div class="thumb-row ps5-thumbs">
+                <img src="imagess/2tb1.jpeg" alt="PS5 Pro 2TB View 1" onclick="document.getElementById('img-ps5-pro-2tb').src='imagess/2tb1.jpeg'" />
+                <img src="imagess/2tb2.jpeg" alt="PS5 Pro 2TB View 2" onclick="document.getElementById('img-ps5-pro-2tb').src='imagess/2tb2.jpeg'" />
+                <img src="imagess/2tb3.jpeg" alt="PS5 Pro 2TB View 3" onclick="document.getElementById('img-ps5-pro-2tb').src='imagess/2tb3.jpeg'" />
+                <img src="imagess/2tb4.jpeg" alt="PS5 Pro 2TB View 4" onclick="document.getElementById('img-ps5-pro-2tb').src='imagess/2tb4.jpeg'" />
+                <img src="imagess/2tb5.jpeg" alt="PS5 Pro 2TB View 5" onclick="document.getElementById('img-ps5-pro-2tb').src='imagess/2tb5.jpeg'" />
+            </div>
+        </div>
+        <div class="ps5-info">
+            <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; PlayStation 5 Pro PS5 Pro Advanced Ray Tracing &amp; AI Upscaling (2TB)</h3>
+            <p class="ps5-sub">2TB SSD | Select Disc / Digital &amp; Warranty</p>
+            <div class="card-bottom">
+                <select id="sel-ps5-pro-2tb" class="variant-select" onchange="updateVariantPrice(this,'price-ps5-pro-2tb')">
+                    <option value="prod-6" data-sale="7866.00" data-ori="" data-label="PS5 Pro Disc 2TB (Sup 6M)">Pro Disc 2TB - Sup 6M (RM 7,866.00)</option>
+                    <option value="prod-12" data-sale="7916.00" data-ori="" data-label="PS5 Pro Disc 2TB (Sup 12M)">Pro Disc 2TB - Sup 12M (RM 7,916.00)</option>
+                    <option value="prod-my" data-sale="7916.00" data-ori="" data-label="PS5 Pro Disc 2TB (MY Set 15M)" disabled="disabled">Pro Disc 2TB - MY Set 15M (OOS)</option>
+                    <option value="prod2-6" data-sale="8166.00" data-ori="" data-label="PS5 Pro Disc (2DS) (Sup 6M)">Pro Disc (2DS) - Sup 6M (RM 8,166.00)</option>
+                    <option value="prod2-12" data-sale="8216.00" data-ori="" data-label="PS5 Pro Disc (2DS) (Sup 12M)">Pro Disc (2DS) - Sup 12M (RM 8,216.00)</option>
+                    <option value="prod2-my" data-sale="8216.00" data-ori="" data-label="PS5 Pro Disc (2DS) (MY Set 15M)" disabled="disabled">Pro Disc (2DS) - MY Set 15M (OOS)</option>
+                    <option value="prodig-6" data-sale="7486.10" data-ori="" data-label="PS5 Pro Digital 2TB (Sup 6M)">Pro Digital 2TB - Sup 6M (RM 7,486.10)</option>
+                    <option value="prodig-12" data-sale="7416.00" data-ori="" data-label="PS5 Pro Digital 2TB (Sup 12M)">Pro Digital 2TB - Sup 12M (RM 7,416.00)</option>
+                    <option value="prodig-my" data-sale="7656.00" data-ori="" data-label="PS5 Pro Digital 2TB (MY Set 15M)">Pro Digital 2TB - MY Set 15M (RM 7,656.00)</option>
+                    <option value="prodig2-6" data-sale="7666.00" data-ori="" data-label="PS5 Pro Digital (2DS) (Sup 6M)">Pro Digital (2DS) - Sup 6M (RM 7,666.00)</option>
+                    <option value="prodig2-12" data-sale="7716.00" data-ori="" data-label="PS5 Pro Digital (2DS) (Sup 12M)">Pro Digital (2DS) - Sup 12M (RM 7,716.00)</option>
+                    <option value="prodig2-my" data-sale="7716.00" data-ori="" data-label="PS5 Pro Digital (2DS) (MY Set 15M)" disabled="disabled">Pro Digital (2DS) - MY Set 15M (OOS)</option>
+                </select>
+                <p id="price-ps5-pro-2tb" class="price">RM 7866.00</p>
+                <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-ps5-pro-2tb','PS5 Pro 2TB Console')">Add to Cart</button>
+                <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. PS5 Marvel's Wolverine Limited Edition Slim Digital Console -->
+    <div class="card ps5-card">
+        <div class="ps5-media">
+            <div class="ps5-badges"><span class="badge tag-sale">12.12 Sale</span><span class="badge tag-bestseller">Limited Edition</span></div>
+            <div class="game-img-box" onclick="openLightbox(event,'img-ps5-wolv','PS5 Marvel\'s Wolverine Limited Edition')">
+                <img id="img-ps5-wolv" src="imagess/wol1.jpeg" alt="PS5 Marvel's Wolverine Limited Edition Slim Digital Console" />
+            </div>
+            <div class="thumb-row ps5-thumbs">
+                <img src="imagess/wol1.jpeg" alt="PS5 Wolverine Edition View 1" onclick="document.getElementById('img-ps5-wolv').src='imagess/wol1.jpeg'" />
+                <img src="imagess/wol2.jpeg" alt="PS5 Wolverine Edition View 2" onclick="document.getElementById('img-ps5-wolv').src='imagess/wol2.jpeg'" />
+                <img src="imagess/wol3.jpeg" alt="PS5 Wolverine Edition View 3" onclick="document.getElementById('img-ps5-wolv').src='imagess/wol3.jpeg'" />
+                <img src="imagess/wol4.jpeg" alt="PS5 Wolverine Edition View 4" onclick="document.getElementById('img-ps5-wolv').src='imagess/wol4.jpeg'" />
+                <img src="imagess/wol5.jpeg" alt="PS5 Wolverine Edition View 5" onclick="document.getElementById('img-ps5-wolv').src='imagess/wol5.jpeg'" />
+            </div>
+        </div>
+        <div class="ps5-info">
+            <h3><span class="mall-tag">Mall</span> &#12304;12.12 SALE&#12305; PS5 PlayStation 5 Marvel's Wolverine Limited Edition Slim Digital Console</h3>
+            <p class="ps5-sub">825GB Slim Digital | MY &amp; Supplier Warranty</p>
+            <div class="card-bottom">
+                <select id="sel-ps5-wolv" class="variant-select" onchange="updateVariantPrice(this,'price-ps5-wolv')">
+                    <option value="wolv-my12" data-sale="3316.00" data-ori="" data-label="Slim Digital 825GB (MY 12M)">Slim Digital 825GB - MY 12M (RM 3,316.00)</option>
+                    <option value="wolv-sup6" data-sale="4106.00" data-ori="" data-label="Slim Digital 825GB (Sup 6M)">Slim Digital 825GB - Sup 6M (RM 4,106.00)</option>
+                    <option value="wolv-sup12" data-sale="4156.00" data-ori="" data-label="Slim Digital 825GB (Sup 12M)">Slim Digital 825GB - Sup 12M (RM 4,156.00)</option>
+                </select>
+                <p id="price-ps5-wolv" class="price">RM 3316.00</p>
+                <button type="button" class="shopee-btn" onclick="addVariantToCart('sel-ps5-wolv','PS5 Wolverine Limited Edition Slim Digital')">Add to Cart</button>
+                <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="shopee-ext-link">Buy on Official Shopee Mall &#8599;</a>
+            </div>
+        </div>
+         </div>
+</div>
+    </main>
+    </div>
+
+    <div id="img-lightbox" onclick="closeLightbox()">
+        <div class="lightbox-inner" onclick="event.stopPropagation()">
+            <button type="button" class="lightbox-close" onclick="closeLightbox()">&times;</button>
+            <img id="lightbox-img" src="images/sw2-zelda.jfif" alt="Zoomed Console Preview" />
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <div id="cart-modal">
+        <div class="cart-modal-content">
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+            <h2 class="section-title" style="margin-top:0;">Your OTAKUYA Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="form-group" style="margin-top:15px;">
+                <label for="shipping-region">Select Delivery Region (Supported Logistics: SPX, PosLaju, GDEX, J&amp;T):</label>
+                <select id="shipping-region" onchange="renderCart()">
+                    <option value="peninsular">Peninsular Malaysia (FREE above RM150 / RM8 under RM150)</option>
+                    <option value="east">Sabah &amp; Sarawak (Flat Rate RM18.00)</option>
+                </select>
+            </div>
+            <div id="cart-summary" style="background:var(--bg-surface-soft); border:1px solid var(--border-light); padding:15px; border-radius:8px; margin-bottom:15px;"></div>
+            <div id="checkout-section">
+                <h3 style="margin-bottom:10px; color:var(--text-main);">Instant Checkout Details</h3>
+                <form action="#" onsubmit="submitOrder(event)">
+                    <div class="form-group"><label for="cust-name">Full Name:</label><input type="text" id="cust-name" placeholder="e.g. Ahmad Daniel" /></div>
+                    <div class="form-group"><label for="cust-phone">WhatsApp / Phone Number:</label><input type="text" id="cust-phone" placeholder="e.g. 012-3456789" /></div>
+                    <div class="form-group"><label for="cust-address">Full Delivery Address &amp; Postcode:</label><textarea id="cust-address" rows="2" placeholder="No. 12, Jalan Gembira, 58200 Kuala Lumpur"></textarea></div>
+                    <div class="form-group"><label for="cust-payment">Payment Method (Supported by OTAKUYA):</label>
+                        <select id="cust-payment">
+                            <option value="Online Banking (FPX)">Online Banking (FPX)</option>
+                            <option value="ShopeePay / SPayLater">ShopeePay / SPayLater</option>
+                            <option value="Atome / GrabPayLater (0% Installments)">Atome / GrabPayLater (0% Installments)</option>
+                            <option value="Credit / Debit Card (Visa / Mastercard)">Credit / Debit Card (Visa / Mastercard)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="shopee-btn" style="width:100%; font-size:15px;">Place Order Now</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer">
+        <p><strong>OTAKUYA Gaming &amp; Tech Malaysia</strong> | Kuala Lumpur | Official Shopee Mall: <a href="https://shopee.com.my/otakuya?entryPoint=ShopBySearch&amp;searchKeyword=otakuya" target="_blank" class="footer-shopee-link">shopee.com.my/otakuya</a></p>
+        <div class="disclaimer-box">
+            <p><strong>DISCLAIMER:</strong> This website is <strong>NOT</strong> the official website of OTAKUYA. This website was developed strictly for the purpose of learning XHTML &amp; CSS for course IML254 (Introduction to Web Content Development) only.</p>
+            <p>&copy; 2026 OTAKUYA Corporate Website Project | <a href="group.html">View Group Members (group.html)</a></p>
+            <p>Recommended Browser: Google Chrome / Microsoft Edge | Recommended Resolution: 1920 x 1080 | Last Updated: December 2026</p>
+        </div>
+    </div>
+<script type="text/javascript">
+    //<![CDATA[
+        function updateConsolePrice(val) {
+            var el = document.getElementById('console-price-val');
+            if (el) { el.textContent = 'RM ' + Number(val).toLocaleString(); }
+            applyConsoleFilters();
+        }
+
+        function getConsolePrice(card) {
+            var sel = card.querySelector('.variant-select');
+            if (sel) {
+                var p = parseFloat(sel.options[sel.selectedIndex].getAttribute('data-sale'));
+                if (!isNaN(p) && p > 0) { return p; }
+            }
+            var txt = card.querySelector('.price');
+            if (txt) {
+                var num = parseFloat(txt.textContent.replace(/[^0-9.]/g, ''));
+                if (!isNaN(num)) { return num; }
+            }
+            return 0;
+        }
+
+        function applyConsoleFilters() {
+            var query = document.getElementById('console-search').value.toLowerCase().trim();
+            var maxP = parseFloat(document.getElementById('console-price-range').value);
+            var preOnly = document.getElementById('flt-preorder').checked;
+            var inStockOnly = document.getElementById('flt-instock').checked;
+            var saleOnly = document.getElementById('flt-sale').checked;
+
+            var cards = document.querySelectorAll('.imp-main .card');
+            var visible = 0;
+
+            for (var i = 0; i < cards.length; i++) {
+                var card = cards[i];
+                var text = card.textContent.toLowerCase();
+                var price = getConsolePrice(card);
+                var show = true;
+
+                if (query && text.indexOf(query) === -1) { show = false; }
+                if (!isNaN(maxP) && price > maxP) { show = false; }
+                if (preOnly && text.indexOf('pre-order') === -1 && text.indexOf('preorder') === -1) { show = false; }
+                if (inStockOnly && (text.indexOf('out of stock') !== -1 || text.indexOf('sold out') !== -1)) { show = false; }
+                if (saleOnly && text.indexOf('sale') === -1 && text.indexOf('12.12') === -1) { show = false; }
+
+                card.classList.toggle('is-hidden', !show);
+                if (show) { visible++; }
+            }
+
+            var countEl = document.getElementById('console-count');
+            if (countEl) { countEl.textContent = 'Showing ' + visible + ' console' + (visible === 1 ? '' : 's'); }
+        }
+
+        function resetConsoleFilters() {
+            document.getElementById('console-search').value = '';
+            document.getElementById('console-price-range').value = 10000;
+            document.getElementById('console-price-val').textContent = 'RM 10,000';
+            document.getElementById('flt-preorder').checked = false;
+            document.getElementById('flt-instock').checked = false;
+            document.getElementById('flt-sale').checked = false;
+            applyConsoleFilters();
+        }
+    //]]]
+document.addEventListener('DOMContentLoaded', function () {
+    const params = new URLSearchParams(window.location.search);
+    const brand = (params.get('brand') || '').toLowerCase();
+
+    function filterByBrand() {
+        if (!brand) return;
+
+        // Grab every card-like block on the page (works even if the wide PS5 card has a unique class)
+        const allCards = Array.from(document.querySelectorAll('.card, .product-card, .console-card, .ps5-card, .ps5-item, .featured-card, .horizontal-card'));
+
+        allCards.forEach(card => {
+            const titleEl = card.querySelector('h3, h2, .product-title, .card-title');
+            const text = (titleEl ? titleEl.textContent : card.textContent).toLowerCase();
+            let show = false;
+
+            if (brand === 'switch' || brand === 'nintendo') {
+                show = text.includes('switch') || text.includes('nintendo');
+            } else if (brand === 'ps' || brand === 'ps5' || brand === 'playstation') {
+                show = text.includes('ps5') || text.includes('ps4') || text.includes('playstation');
+            } else if (brand === 'xbox') {
+                show = text.includes('xbox') && !text.includes('ps5') && !text.includes('playstation');
+            } else {
+                show = true;
+            }
+
+            card.style.display = show ? '' : 'none';
+        });
+
+        // Fix: remove the inner div hide & hide the FULL outer card container
+        // Hide the FULL outer card container for any mismatched wide card
+        document.querySelectorAll('h3, h2').forEach(heading => {
+            const t = heading.textContent.toLowerCase();
+            let shouldHide = false;
+
+            if (brand === 'switch' || brand === 'nintendo') {
+                shouldHide = t.includes('ps5') || t.includes('ps4') || t.includes('playstation') || t.includes('xbox');
+            } else if (brand === 'xbox') {
+                shouldHide = t.includes('ps5') || t.includes('ps4') || t.includes('playstation') || t.includes('switch') || t.includes('nintendo');
+            } else if (brand === 'ps' || brand === 'ps5' || brand === 'playstation') {
+                shouldHide = t.includes('xbox') || t.includes('switch') || t.includes('nintendo');
+            }
+
+            if (shouldHide) {
+                let el = heading.parentElement;
+                while (el && el !== document.body) {
+                    if (el.querySelector('img') && el.textContent.toLowerCase().includes('rm')) {
+                        el.style.display = 'none';
+                        break;
+                    }
+                    el = el.parentElement;
+                }
+            }
+        });
+    }
+
+    filterByBrand();
+
+    // Hook Reset Filters button: clear search/price/checkboxes, STAY on the current brand page
+    const resetBtn = Array.from(document.querySelectorAll('button, a'))
+        .find(el => el.textContent.trim().toLowerCase().includes('reset'));
+    if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+            // Wait a tiny moment for your default reset function to unhide everything,
+            // then immediately re-apply the current URL's ?brand=... filter
+            setTimeout(function () {
+                filterByBrand();
+            }, 0);
+        });
+    }
+});
+</script>
+</body>
+</html>
